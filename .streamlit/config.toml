@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#2E6F6E"
+backgroundColor = "#F4F2EC"
+secondaryBackgroundColor = "#E5EAE9"
+textColor = "#1A1A1A"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+headingFont = "Lora:https://fonts.googleapis.com/css2?family=Lora:wght@600;700&display=swap"
+baseRadius = "small"
+chartCategoricalColors = ["#102A43", "#2E6F6E", "#5B6B79", "#7A9A6F", "#9B2C2C", "#B5532C", "#1E3A5F", "#6FA8A6"]
+
+[theme.sidebar]
+backgroundColor = "#102A43"
+secondaryBackgroundColor = "#1E3A5F"
+textColor = "#F4F2EC"
+primaryColor = "#2E6F6E"
